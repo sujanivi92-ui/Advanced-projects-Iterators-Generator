@@ -1,0 +1,5 @@
+INFO: Server started
+ERROR: Database failed
+WARNING: Low disk space
+INFO: User logged in
+ERROR: Timeout error
